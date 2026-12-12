@@ -1,0 +1,9 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "quick-update-website",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./out"
+  }
+}
